@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en" data-page="itinerary">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Itineraries - TripPlanPro</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<nav>
+  <a href="index.html">Home</a>
+  <a href="destinations.html">Destinations</a>
+  <a href="itinerary.html">Itineraries</a>
+  <a href="booking.html">Booking</a>
+  <a href="about.html">About</a>
+</nav>
+<header>
+  <h1>Plan Your Itinerary</h1>
+</header>
+
+<section>
+  <h2>Build Your Trip Plan</h2>
+  <form>
+    <label for="destination">Destination</label>
+    <select id="destination" name="destination" required>
+      <option value="">--Select--</option>
+      <option value="paris">Paris</option>
+      <option value="bali">Bali</option>
+      <option value="newyork">New York</option>
+      <option value="tokyo">Tokyo</option>
+      <option value="rome">Rome</option>
+    </select>
+
+    <label for="startdate">Start Date</label>
+    <input type="date" id="startdate" name="startdate" required />
+
+    <label for="enddate">End Date</label>
+    <input type="date" id="enddate" name="enddate" required />
+
+    <label for="activities">Preferred Activities</label>
+    <input type="text" id="activities" name="activities" placeholder="e.g., Museums, Beaches, Hiking" />
+
+    <button type="submit" class="button">Generate Itinerary</button>
+  </form>
+</section>
+
+<footer>
+  © 2025 TripPlanPro. All rights reserved.
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
